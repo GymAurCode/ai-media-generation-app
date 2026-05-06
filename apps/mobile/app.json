@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Phantom City AI",
+    "slug": "umx-ai",
+    "scheme": "phantomcityai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "icon": "./public/logo.jpeg",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.phantomcityai.app",
+      "icon": "./public/logo.jpeg"
+    },
+    "android": {
+      "package": "com.phantomcityai.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./public/logo.jpeg",
+        "backgroundColor": "#0B0F1A"
+      }
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-av"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d4008eb9-9da9-46f2-ab16-ce1a10ce94a5"
+      }
+    },
+    "owner": "1umermughal4554"
+  }
+}

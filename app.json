@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "extra": {
+      "eas": {
+        "projectId": "d4008eb9-9da9-46f2-ab16-ce1a10ce94a5"
+      }
+    },
+    "android": {
+      "package": "com.umx"
+    },
+    "ios": {
+      "bundleIdentifier": "com.umx",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    }
+  }
+}
